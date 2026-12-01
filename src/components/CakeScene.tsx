@@ -73,7 +73,7 @@ export const CakeScene: React.FC<CakeSceneProps> = ({
     });
     sound.playPuff();
   };
-  
+
 
   const handleBlowAll = () => {
     if (hasCelebrated || isBlowingAll) return;
@@ -89,6 +89,7 @@ export const CakeScene: React.FC<CakeSceneProps> = ({
       }
     });
   };
+  
 
   return (
     <div className="flex flex-col items-center justify-center min-h-[68vh] py-2 px-4 text-center select-none">
