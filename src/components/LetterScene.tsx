@@ -254,6 +254,7 @@ export const LetterScene: React.FC<LetterSceneProps> = ({
                 )}
               </motion.span>
             </h2>
+            
 
             {wish.age && (
               <p className="font-outfit text-sm sm:text-base font-medium text-theme-subtext mt-2 flex items-center justify-center gap-1.5">

@@ -73,6 +73,7 @@ export const CakeScene: React.FC<CakeSceneProps> = ({
     });
     sound.playPuff();
   };
+  
 
   const handleBlowAll = () => {
     if (hasCelebrated || isBlowingAll) return;
